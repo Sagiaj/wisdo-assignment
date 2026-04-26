@@ -1,0 +1,15 @@
+node_modules
+dist
+build
+.DS_Store
+*.log
+CLAUDE.md
+GEMINI.md
+AGENTS.md
+ARCHITECTURE.md
+ARCHITECTURE_PATTERNS.md
+CODE_CONVENTIONS.md
+.env
+.claude
+.kilo
+.codex
